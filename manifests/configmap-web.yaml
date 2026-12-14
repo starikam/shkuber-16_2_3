@@ -1,0 +1,19 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: web-content
+data:
+  multitool-http-port: "8080"
+  multitool-https-port: "8443"
+  index.html: |
+    <!doctype html>
+    <html lang="ru">
+      <head>
+        <meta charset="utf-8">
+        <title>Страница из ConfigMap</title>
+      </head>
+      <body>
+        <h1>Привет от Kubernetes!</h1>
+        <p>Эта страница загружена из ConfigMap web-content.</p>
+      </body>
+    </html>
